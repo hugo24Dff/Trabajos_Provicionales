@@ -1,74 +1,36 @@
-﻿# 🎮 Tekhnaryan
+# Tekhnaryan
 
-> **Tekhnaryan** es un juego de combate por turnos en el que los jugadores deberán tomar decisiones estratégicas para enfrentarse a sus enemigos, administrar sus recursos y mejorar progresivamente sus habilidades.
 
----
+> **Tekhnaryan* es un jugego por turnos donde la principal mecanica es la repeticion mecanica y el subido de nivel para asi poder vencer a los enemigos.
 
-## 📖 Descripción
 
-El juego está basado en un sistema de **combate por turnos**. Durante cada enfrentamiento, el jugador puede elegir diferentes acciones para adaptarse a la situación y conseguir la victoria.
+##  Descripción
 
-El progreso del jugador está ligado a un sistema de **mejora de habilidades**, permitiendo fortalecer las capacidades del personaje conforme avanza en el juego.
+El juego está inspirado en la mecánica principal de los videojuegos llamada "juegos por turno" donde cada jugador tiene un turno donde podrá hacer diferentes acciones, en este caso, podrá bloquear, atacar y curarse.
 
----
+Al finalizar una pelea tendrá la oportunidad de subir una habilidad la cual podrá ser usada para vencer a los enemigos más fácilmente.
 
-## ⚔️ Sistema de combate
+#### Abilidades
 
-Durante los combates, el jugador dispone de las siguientes habilidades:
+* Atacar
+* Bloquear
+* Curar
 
-| Habilidad | Descripción |
-|:---:|---|
-| ⚔️ **Atacar** | Inflige daño al enemigo. |
-| 🛡️ **Bloquear** | Reduce o evita parte del daño recibido. |
-| ❤️ **Curar** | Recupera parte de los puntos de vida del personaje. |
+#### Pasos para Subir de nivel
 
----
+1. Iniciar Sesion
+2. Abrir el juego
+3. Presionar Jugar
+4. Jugar hasta perder o ganar
+5. Ir a la seccion de habilidades
+6. Seleccionar la habilidad a subir
 
-## 📈 Progresión y subida de nivel
+![This is an alt text.](/image/Markdown-mark.svg "This is a sample image.")
 
-Para mejorar las habilidades del personaje, el jugador debe seguir el siguiente proceso:
+[Repositorio](https://github.com/emiliano324-lang/primer-repositorio)
 
-1. **Iniciar sesión** en el sistema.
-2. **Abrir el juego**.
-3. Seleccionar la opción **Jugar**.
-4. Participar en combates hasta **ganar o perder la partida**.
-5. Acceder a la sección de **Habilidades**.
-6. Seleccionar la habilidad que se desea **mejorar**.
-7. Aplicar la mejora y continuar avanzando.
-
----
-
-## 🕹️ Flujo general del juego
-
-```text
-┌──────────────┐
-│ Iniciar      │
-│ sesión       │
-└──────┬───────┘
-       ↓
-┌──────────────┐
-│ Abrir juego  │
-└──────┬───────┘
-       ↓
-┌──────────────┐
-│    Jugar     │
-└──────┬───────┘
-       ↓
-┌──────────────┐
-│   Combate    │
-└──────┬───────┘
-       ↓
- ┌─────┴─────┐
- ↓           ↓
-Ganar      Perder
- ↓           ↓
- └─────┬─────┘
-       ↓
-┌──────────────┐
-│  Habilidades │
-└──────┬───────┘
-       ↓
-┌──────────────┐
-│   Mejorar    │
-│  habilidad   │
-└──────────────┘
+  | Suscripcion   | Precio        |
+  | ------------- |:-------------:|
+  | Bronze        | 16$           |
+  | Plata         | 25$           |
+  | Oro           | 35$           |

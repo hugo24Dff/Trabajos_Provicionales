@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang = "ES">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio FizzBuzz</title>
+</head> 
+
+
+<script>
+
+let valido = false;
+let numero;
+
+    while(!valido){
+        const entrada = prompt("Ingresa un numero");
+        if(entrada === null){
+            consol.log("Ingresa un valor valido");
+            break;
+        }
+        numero = Number(entrada);
+
+        if(entrada.trim() !== "" && numero > 0 && Number.isInteger(numero)){
+            valido = true;
+        } else {
+            console.log("Ingresa un numero entero positivo sin decimal")
+        }
+
+    }
+
+    if(valido){
+        if(numero % 3 === 0 && numero % 5 === 0){
+            console.log("FizzBuzz");
+        }else if(numero % 3 === 0){
+            console.log("Fizz")
+        }else if(numero % 5 === 0){
+            console.log("Buzz")
+        }else{
+            console.log("Ninguno de los dos")
+        }
+
+    }
+
+
+
+
+
+
+</script>
+
+
+
+
+
+</html>

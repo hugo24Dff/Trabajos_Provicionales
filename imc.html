@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang = "ES">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de IMC</title>
+</head> 
+    
+    <script>
+        const peso = prompt("Ingresa tu peso");
+        const altura = prompt("Ingresa tu altura");
+    
+
+
+
+        function calcularIMC(peso,altura){
+            return peso/(altura * altura);
+        }
+
+        const imc = calcularIMC(peso,altura);
+
+        if (imc < 18.5) {
+            console.log("Peso Bajo")
+        } else if (imc < 25) {
+            console.log("Peso Normal")
+        } else if (imc < 30){
+             console.log("Sobre peso")
+        }else{
+             console.log("Obecidad")
+        }
+
+
+
+
+        console.log("Su imc es "+imc);
+
+    
+    </script>
+    
+
+</html>
